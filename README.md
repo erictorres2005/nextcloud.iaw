@@ -39,3 +39,10 @@ Proyecto individual del módulo Implantación de Aplicaciones Web.
 - Archivo oficial descargado y SHA-256 verificado.
 - Aplicación extraída en /var/www/nextcloud.
 - Propietario asignado: www-data:www-data.
+
+## Base de datos
+
+- MariaDB 11.8.6.
+- Base dedicada: nextcloud_iaw.
+- Usuario limitado a nextcloud_iaw en localhost.
+- Conexión comprobada desde el cliente MariaDB.
