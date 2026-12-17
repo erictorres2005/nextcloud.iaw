@@ -15,3 +15,14 @@ Proyecto individual del módulo Implantación de Aplicaciones Web.
 ## Progreso
 
 - Preparación e inventario inicial del servidor completados.
+
+## Convivencia de Nginx y Apache
+
+- Nginx conserva el puerto 80.
+- Apache está activo en los puertos 443 y 8080.
+- La escucha de Apache en el puerto 80 está deshabilitada para evitar el conflicto con Nginx.
+- Se conservaron los Virtual Hosts existentes.
+
+## Pendiente
+
+- Instalar Nextcloud y preparar su Virtual Host HTTPS.
