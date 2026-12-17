@@ -26,3 +26,9 @@ Proyecto individual del módulo Implantación de Aplicaciones Web.
 ## Pendiente
 
 - Instalar Nextcloud y preparar su Virtual Host HTTPS.
+
+## Preparación de PHP
+
+- PHP CLI 8.5.4.
+- Módulo intl instalado y activo.
+- Comprobados los módulos PHP de XML, GD, cURL, MySQL, mbstring y ZIP.
