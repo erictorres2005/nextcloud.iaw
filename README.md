@@ -32,3 +32,10 @@ Proyecto individual del módulo Implantación de Aplicaciones Web.
 - PHP CLI 8.5.4.
 - Módulo intl instalado y activo.
 - Comprobados los módulos PHP de XML, GD, cURL, MySQL, mbstring y ZIP.
+
+## Descarga de Nextcloud
+
+- Versión instalada: 35.0.4.
+- Archivo oficial descargado y SHA-256 verificado.
+- Aplicación extraída en /var/www/nextcloud.
+- Propietario asignado: www-data:www-data.
